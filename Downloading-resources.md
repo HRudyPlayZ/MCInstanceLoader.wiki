@@ -10,6 +10,6 @@
 
 ## Use hashing to check files
 
-## Create side-specific files
+## Creating side-specific files
 
 ## Notes
