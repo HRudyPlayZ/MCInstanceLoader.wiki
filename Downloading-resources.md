@@ -1,12 +1,12 @@
-## Creating the resources.packconfig file
+## Creating the resources.packconfig
 
-## Downloading files from a URL
+## Download files from a URL
 
-## Following URLs
+## Follow URLs
 
-## Downloading files from CurseForge
+## Download files from CurseForge
 
-## Downloading files from Modrinth
+## Download files from Modrinth
 
 ## Use hashing to check files
 
