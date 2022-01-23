@@ -1,3 +1,3 @@
-## File structure outside of the file
+## Outside of the file
 
-## Layout of the MCInstance file
+## Inside of the file
