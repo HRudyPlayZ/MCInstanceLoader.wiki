@@ -4,7 +4,7 @@ mod will try to extract it to a temporary folder, it will then download every fi
 and put store them in the `overrides` folder while respecting the given destination path. After that, it will then
 move and merge the content of the overrides folder with the minecraft root folder (usually `.minecraft`).
 
-The file gets disabled (renamed to .disabled or delete, depending on your config) after a succesful install so the game can safely ignore it on the next launch.
+The file gets disabled (renamed to .disabled or deleted, depending on your config) after a succesful install so the game can safely ignore it on the next launch.
 
 I chose to rename this zip file to end with `.mcinstance` in order to allow a potential use with 3rd party launchers in the future. Remember,
 the goal of MCInstance files is to be an alternative modpack distribution format. Using a custom extension would allow operating systems such as
