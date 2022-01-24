@@ -33,3 +33,6 @@ Most folders will automatically get replaced, deleting all the existing content 
 **NOTE:** It is possible to overwrite existing mod files, even if they're already loaded by Forge. This works as expected, however, keep in mind that replacing a loaded `jar` file with a different one that doesn't have the same classes (different mod or version) may lead to Forge automatically crashing after the installation is complete, as the class files the game tries to load could not be found anymore. This is a minor issue, but doing so will probably prevent the GUI from happening. This isn't something i can fix on my end.
 
 I would recommend users to delete their mods folder before doing any modpack update to prevent this. It should not matter as user-added mods should go in the `carryover` folder anyways.
+
+## Adding metadata to your file
+WIP text. Placeholder.
