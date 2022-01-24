@@ -35,4 +35,21 @@ Most folders will automatically get replaced, deleting all the existing content 
 I would recommend users to delete their mods folder before doing any modpack update to prevent this. It should not matter as user-added mods should go in the `carryover` folder anyways.
 
 ## Adding metadata to your file
-WIP text. Placeholder.
+You can, and should add metadata to your `mcinstance` file. Sure, the mod doesn't use it as of now, but a third party launcher may use them at some point to provide more info for your pack.
+Doing so is pretty easy, just create a `.packconfig` file, and name it `metadata.packconfig`, then just copy and fill out this template:
+
+```ini
+[file]
+formatVersion = 1 # Don't change this for now, only do if there's a significant format update in the future.
+
+[modloader]
+type = forge
+version = [Your forge version, ex: 1614]
+minecraftVersion = [Your Minecraft version, ex: 1.7.10]
+
+[pack]
+name = [Your pack name]
+author = [Your name]
+description = [A short description, only on one line]
+version = [Your pack version]
+```
