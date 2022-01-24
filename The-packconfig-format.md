@@ -34,5 +34,5 @@ key3 = this is, a "list", of strings, strings can even include a comma (\,) like
 # Meaning that, yes, you can even include equals (=) in values.
 # Normal values are stripped from surrounding whitespaces, same for values inside lists.
 ```
-As you can see, they're very easy to use.
-Using my own format also gives me the freedom of creating exactly the syntax i want, and adapt the parser per different keys, which is pretty useful.
+As you can see, those files are very easy to use.
+Using my own format also gives me the freedom of creating exactly the syntax i want, and adapt the parser on a per key level, which is pretty neat.
