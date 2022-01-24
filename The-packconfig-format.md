@@ -26,11 +26,11 @@ key2 = value2
 [object B]
 key1 = value1
 key2 = another Value
-key3 = "list","of","strings"
+key3 = this is, a "list", of strings, strings can even include a comma (\,) like that
+# The list above would be seen like this: [this is], [a "list"], [of strings], [strings can even include a comma (,) like that]
 
-# Note: Empty lines don't count for anything, invalid (or non-existant) keys are ignored.
-# Spaces are trimmed alongside the value and the key, and the entire line after the equals is considered to be the value.
-# Normal strings cannot be surrounded with quotes, as they include the entire remaining part of the line up to a potential comment.
-# You can even put equals (=) inside the string with no issue. You cannot insert newlines and other stuff, as they will just be seen as `\n`.
-# You cannot surround lists with anything other than the above format.
+# Empty lines and inexistant keys get ignored.
+# Anything after the first equal is considered to be part of the value, no need to use any wrapper or anything.
+# Meaning that, yes, you can even include equals (=) in values.
+# Normal values are stripped from surrounding whitespaces, same for values inside lists.
 ```
