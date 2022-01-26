@@ -10,8 +10,10 @@ It looks similar in syntax to an INI or a TOML file.
 Like i said above, `packconfig` files are very similar to TOML ones, here's an example:
 
 ```INI
-[object A]
-key1 = value1 #This is a comment. Everything after an # is ignored.
+#This is a comment. Everything after an # is ignored.
+
+[object A] #The object name, should be unique for each object.
+key1 = value1
 key2 = value2
 
 [object B]
