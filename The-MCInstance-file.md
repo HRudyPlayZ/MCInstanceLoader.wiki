@@ -36,7 +36,7 @@ I would recommend users to delete their `mods` folder before doing any modpack u
 
 ## Adding metadata to your file
 You can, and should add metadata to your `mcinstance` file. Sure, the mod doesn't use it as of now, but a third party launcher may use it at some point to provide more info for your pack.
-Doing so is pretty easy, just create a `.packconfig` file, and name it `metadata.packconfig`, then place it in the file's root and just copy and fill out this template:
+Doing so is pretty easy, just create a [packconfig](https://github.com/HRudyPlayZ/MCInstanceLoader/wiki/The-packconfig-format) file, and name it `metadata.packconfig`, then place it in the file's root and just copy and fill out this template:
 
 ```ini
 [file]
