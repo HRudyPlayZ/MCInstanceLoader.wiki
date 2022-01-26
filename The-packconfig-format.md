@@ -2,7 +2,7 @@
 This is a general config file format used for multiple things in `.mcinstance` files, and by extension, this mod.
 
 It is the format used for [downloading files](https://github.com/HRudyPlayZ/MCInstanceLoader/wiki/Downloading-resources) or even 
-adding metadata to your mcinstance pack. It is pretty easy to use and was created to be a minimalistic config format.
+[adding metadata](https://github.com/HRudyPlayZ/MCInstanceLoader/wiki/The-MCInstance-file#adding-metadata-to-your-file) to your mcinstance pack. It is pretty easy to use and was created to be a minimalistic config format.
 It looks similar in syntax to an INI or a TOML file.
 
 
