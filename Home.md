@@ -20,6 +20,8 @@ This is where you can set the maximum amount of redirections a website can do, w
 This mod also bundles a `carryover` feature. After the mod succesfully installed the MCInstance file, a few files might have been removed in the process.
 Things like resourcepacks, shaders etc. In order to prevent this while still allowing packs to clear certain folders, the `carryover` feature was put in place.
 
-It lets modpack players put any files there (while respecting the `.minecraft` folder structure), and they will be copied back after the installation is complete. 
+It lets modpack players put any files there (while respecting the `.minecraft` folder structure), and they will be copied back after the installation is complete. It allows players to overwrite any file they want, if they don't want a specific mod installed for example. 
+
+To use it, simply place files into the newly created `carryover` folder in the `.minecraft` (minecraft root) folder.
 
 ## How to troubleshoot issues
