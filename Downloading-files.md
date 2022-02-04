@@ -36,7 +36,8 @@ follows = Download
 ```
 This will download the 1.7.10 version of Optifine by simulating a click on the `Download` button.
 
-**NOTE:** The text used by the `follows` property is the one present inside the html button (`<blabla> This would be the text here </blabla>`).
+**NOTE:** The text used by the `follows` property is the one present inside the html button
+(`<blabla> This would be the text here </blabla>`).
 
 
 
