@@ -25,3 +25,11 @@ It lets modpack players put any files there (while respecting the `.minecraft` f
 To use it, simply place files into the newly created `carryover` folder in the `.minecraft` (minecraft root) folder.
 
 ## How to troubleshoot issues
+As you may have noticed, the game also created a `details.log` file.
+In order to facilitate troubleshooting, i decided to create a separate file for logs. This has the benefit of only including the messages sent by the mod in an easier to read way. It will include every message, even if you disable the `verboseMode` option, used to add certain messages in the standard game log too. Its goal is to easily let the user see where they've gone wrong, which address might have been mistyped or which property is incorrect.
+
+In addition to this, the mod will also display a results screen after the installation, telling the player whether the pack has been succesfully installed (with the customized message set in the `config.cfg`) or whether it failed, while showing a brief list of which errors happened and why.
+In case of an error, the game will also show a button to open the `details.log` file directly, next to the (optionally timed) quit game button.
+
+Most issues are generally caused by an error in the URL, a server being down momentarily or permanently, a different hash from what is given in the `resources.packconfig` file, an antivirus blocking the download or an incorrect file name. Check those in priority.
+Feel free to create an issue [here](https://github.com/HRudyPlayZ/MCInstanceLoader/issues) if you could not solve the issue yourself. Make sure the issue you're reporting doesn't already have a post there, as it may be a known issue that i'm already working to fix.
