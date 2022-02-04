@@ -32,4 +32,5 @@ In addition to this, the mod will also display a results screen after the instal
 In case of an error, the game will also show a button to open the `details.log` file directly, next to the (optionally timed) quit game button.
 
 Most issues are generally caused by an error in the URL, a server being down momentarily or permanently, a different hash from what is given in the `resources.packconfig` file, an antivirus blocking the download or an incorrect file name. Check those in priority.
+
 Feel free to create an issue [here](https://github.com/HRudyPlayZ/MCInstanceLoader/issues) if you could not solve the issue yourself. Make sure the issue you're reporting doesn't already have a post there, as it may be a known issue that i'm already working to fix.
