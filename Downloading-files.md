@@ -61,7 +61,7 @@ fileId = 000000 # The FileID of the file you want to download, present inside th
 
 **NOTE:** The `API` might be subject to change and be unstable at times. I will try to update the mod if the API changes.
 It is also entirely possible that some downloads won't be counted as `Overwolf` decided to mess with it.
-This isn't something i can fix on my end for now, unless the `community` creates an unofficial API or Overwolf itself reverts those `changes`.
+This isn't something i can fix on my end for now, unless the `community` creates an unofficial API or Overwolf lets us download files and reward devs at the same time.
 
 - Automatically guessing the file URL without using the API
 
