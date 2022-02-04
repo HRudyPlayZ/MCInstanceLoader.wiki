@@ -7,6 +7,10 @@ Those files are called `resources` and can be easily configured by creating a ne
 
 Each resource is created by creating a new object, the resource name gets defined by the object name, read more about the syntax [here](https://github.com/HRudyPlayZ/MCInstanceLoader/wiki/The-packconfig-format#the-file-syntax).
 
+**NOTE:** If any error happens when downloading files, the mod won't replace any present file or do the other steps and will throw the detailed error screen instead.
+
+
+
 ## Downloading resources from a URL
 Downloading files from a web URL is pretty simple with this system. Just create a new resource like so:
 ```ini
@@ -17,10 +21,10 @@ url = https://www.example.com/MyResource.jar #A direct link to the file, or a li
 ```
 This will download the file and save it to the specified location.
 
-You also have the option to specify `follows` for URL files. Think of them as a `list` of `buttons` that would be pressed in order to allow the download.
+You also have the option to specify a list of `follows` for URL files. Think of it as a list of `buttons` that will be pressed in order to start the download.
 This can be useful on websites like `Mediafire` or the official `Optifine` website which creates a new download address each time you click the download link. To do so, just add the `follows` property to your resource. 
 
-This property is a `list` of strings separated by commas. If you ever need to put a comma in your text, just put a backlash (`\`) in front of it like so: `\,`. Each string represents a button that will be `clicked` in a certain order.
+This property is a `list` of strings separated by commas. If you ever need to put a comma in your text, just put a backlash (`\`) in front of it like so: `\,`. Each string represents a button that will be clicked in a certain order.
 
 Example below:
 ```ini
@@ -54,6 +58,10 @@ projectId = 000000 # The ProjectID of the project you want to download, on the r
 fileId = 000000 # The FileID of the file you want to download, present inside the download URL of the specific file you want.
 ```
 
+**NOTE:** The `API` might be subject to change and be unstable at times. I will try to update the mod if the API changes.
+It is also entirely possible that some downloads won't be counted as `Overwolf` decided to mess with it.
+This isn't something i can fix on my end for now, unless the `community` creates an unofficial API or Overwolf itself reverts those `changes`.
+
 - Automatically guessing the file URL without using the API
 
 It is also possible for the mod to guess the correct download URL for a Curseforge file if the users adds the `sourceFileName` property to the resource.
@@ -61,7 +69,7 @@ It will try to do as Curseforge files follow a certain URL pattern. If it fails,
 The `sourceFileName` represents the name of the file hosted on `Curseforge`'s servers.
 Only the `sourceFileName` and `fileId` properties are required to use this way, but it is also recommended to add the `projectId` as well, so the mod can try to use the API as a backup plan.
 
-This is how the resource would be written:
+This is how the resource should be written to use this method:
 ```ini
 [My Resource]
 type = curseforge
@@ -70,6 +78,9 @@ projectId = 000000 # optional but recommended
 fileId = 000000 # The FileID of the file you want, see above.
 sourceFileName = TheSuperAmazingMod-1.0.jar # The name of the file hosted on curseforge's servers, aka the name of the file if you never renamed it.
 ```
+
+**NOTE:** Downloading using the direct link might not contribute to the file's download counter as well, see the previous note and blame Overwolf for it.
+
 
 
 ## Downloading resources from Modrinth
@@ -86,9 +97,53 @@ versionId = 000000 # The VersionID of the file you want, you can get it from the
 sourceFileName = TheSuperAmazingMod-1.0.jar # The name of the file hosted on modrinth's servers, aka the name of the file if you never renamed it.
 ```
 
+**NOTE:** The `Modrinth` API might also be subject to change, in which case i will try to update the mod.
+
+
+
 
 ## Using hashing to check files
+[MCInstance](https://github.com/HRudyPlayZ/MCInstanceLoader/wiki/The-MCInstance-file) files also allow to check for file integrity using `hashes` (also called `checksums`).
+Their use is recommended to protect users against potential viruses as they're unique keys calculated with the file's content.
+If at least one of the given file hashes doesn't match with the ones from the downloaded file, the mod will throw an error indicating the file downloaded isn't correct and may have been tampered with.
+
+The mod currently supports the following algorithms: `SHA-512` (can also be written as `SHA512`), `SHA-256` (can also be written as `SHA256`), `SHA-1` (can also be written as `SHA1`), `MD5` and `CRC32`.
+
+You can use multiple algorithms at once, the download will fail if any of those hashes are different.
+
+To use hashing checks, write your resource like this:
+
+```ini
+[My Resource]
+type = url # See above for those options.
+destination = path/toResource.jar
+url = https://www.example.com/MyResource.jar
+
+SHA-256 = AAAAB123AB56D # Put your hash here, you can also write "SHA256" for the property name.
+# The same thing goes with the other SHA algorithms.
+
+MD5 = AAAAB123AB56D # Put your other hash here, if any of those is different in the downloaded file, the download will fail.
+CRC32 = AAAAB123AB56D # Again, put your other hash here. CRC32 uses the big-endian order, so make sure to give it in the right sequence.
+```
+
+**NOTE:** The `CRC32` uses the little-endian order for its hash, which is more common and can be found in apps such as Winrar, OpenHashTab and even online tools, as opposed to big-endian, mainly used by Google's commons library and the md5sum command in Unix.
+
+
 
 ## Creating side-specific files
+Finally, it is possible to mark a certain `resource` as specific to a certain `side`.
+Doing so can be useful for example for certain mods that may only work on `client`/`server` sides and would crash otherwise.
+This also means you can easily create a `mcinstance` file that will both work for servers and clients.
 
-## Notes
+Doing so is pretty easy, just add the `side` property to your resource. It can either be `client`, `server` or `both` (default).
+Any incorrect value will also count as `both`.
+
+Here is an example:
+```ini
+[My Resource]
+type = url # See above for those options.
+destination = path/toResource.jar
+url = https://www.example.com/MyResource.jar
+
+side = client # Can be omitted, can also be set to "server" or "both".
+```
