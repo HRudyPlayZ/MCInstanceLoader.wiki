@@ -36,7 +36,7 @@ I would recommend users to delete their `mods` folder before doing any modpack u
 
 
 ## Adding files to download
-You can easily add files to download by checking the [Downloading files](https://github.com/HRudyPlayZ/MCInstanceLoader/wiki/Downloading-files) page.
+You can easily add files to download (so files not bundled with your `MCInstance` file, but that can be downloaded from the internet) by checking the [Downloading files](https://github.com/HRudyPlayZ/MCInstanceLoader/wiki/Downloading-files) page.
 
 
 ## Adding metadata to your file
