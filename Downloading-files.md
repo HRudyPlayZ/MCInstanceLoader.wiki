@@ -127,7 +127,7 @@ MD5 = AAAAB123AB56D # Put your other hash here, if any of those is different in 
 CRC32 = AAAAB123AB56D # Again, put your other hash here. CRC32 uses the big-endian order, so make sure to give it in the right sequence.
 ```
 
-**NOTE:** The `CRC32` uses the little-endian order for its hash, which is more common and can be found in apps such as Winrar, OpenHashTab and even online tools, as opposed to big-endian, mainly used by Google's commons library and the md5sum command in Unix.
+**NOTE:** The `CRC32` uses the big-endian order for its hash, which is more common and can be found in apps such as Winrar, OpenHashTab and even online tools, as opposed to little-endian, mainly used by Google's commons library and the md5sum command in Unix.
 
 
 
