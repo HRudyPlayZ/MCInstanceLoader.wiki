@@ -1,6 +1,6 @@
 ## How does this work? Why did you chose to rename the zip file?
 The MCInstance file is basically a `zip` file with a specific organization. Whenever the game starts, the
-mod will try to extract it to a temporary folder, it will then download every file added in the `resources.packconfig` file (if it exists),
+mod will try to extract it to a temporary folder, it will then download every file added in the [resources.packconfig](https://github.com/HRudyPlayZ/MCInstanceLoader/wiki/Downloading-files#creating-the-resourcespackconfig) file (if it exists),
 and store them in the `overrides` folder while respecting the given destination path. After that, it will then
 move and merge the content of the overrides folder with the minecraft root folder (usually `.minecraft`).
 
