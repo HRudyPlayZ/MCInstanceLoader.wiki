@@ -33,8 +33,6 @@ Then, just make sure to respect this file structure in your `mcinstance` file:
 
 As you can see, an `mcinstance` file can basically be split into two parts: the `overrides` folder and the `packconfig` files (see below).
 
-***
-
 ## The packconfig file format
 
 As you might have noticed, many files in this archive have the `.packconfig` extension. This a custom config format meant for `.mcinstance` and by extension, this mod. It has a syntax close to `TOML` or `INI` files.
