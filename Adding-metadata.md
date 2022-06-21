@@ -8,7 +8,7 @@ Things like the modpack name, description, which version to install etc. It take
 
 
 ## How to do it
-Doing so is pretty easy, just create a [packconfig](https://github.com/HRudyPlayZ/MCInstanceLoader/wiki/File-formats#the-packconfig-file-format) file, and name it `metadata.packconfig`, then place it at your `MCInstance`'s root.
+Doing so is pretty easy, just create a [packconfig](https://github.com/HRudyPlayZ/MCInstanceLoader/wiki/File-formats#the-packconfig-file-format) file, and name it `metadata.packconfig`, then place it at your [mcinstance](https://github.com/HRudyPlayZ/MCInstanceLoader/wiki/File-formats#the-mcinstance-format)'s root.
 Finally, just copy and fill out this template:
 
 ```INI
