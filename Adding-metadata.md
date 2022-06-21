@@ -1,14 +1,14 @@
 ## Why add metadata to your MCInstance file?
 
 As you may have seen, the goal of MCInstance files is also to serve as a convenient and small platform to share modpacks on.
-This means that you can, and should add metadata to your mcinstance file. 
+This means that you can, and should add metadata to your `.mcinstance` file. 
 
 Sure, the mod doesn't use it as of now, but a third party launcher may use it at some point to provide more info for your pack.
 Things like the modpack name, description, which version to install etc. It takes two minutes and makes your modpack future-proof.
 
 
 ## How to do it
-Doing so is pretty easy, just create a [packconfig](https://github.com/HRudyPlayZ/MCInstanceLoader/wiki/File-formats#the-packconfig-file-format) file, and name it metadata.packconfig, then place it at your MCInstance's root.
+Doing so is pretty easy, just create a [packconfig](https://github.com/HRudyPlayZ/MCInstanceLoader/wiki/File-formats#the-packconfig-file-format) file, and name it `metadata.packconfig`, then place it at your `MCInstance`'s root.
 Finally, just copy and fill out this template:
 
 ```INI
