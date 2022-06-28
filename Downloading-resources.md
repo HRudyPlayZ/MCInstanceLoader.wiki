@@ -134,8 +134,8 @@ Due to them having broken their system, this mod might not always contribute to 
 
 ## Making resources side-specific
 
-Optionally, it is possible to mark a certain `resource` as specific to a certain `side`. 
-Doing so can be useful for example for certain mods that may only work on `client`/`server` sides and would crash otherwise.
+Optionally, it is possible to mark a certain resource as specific to a certain `side`. 
+Doing so can be useful for example for certain mods that may only work on client/server sides and would crash otherwise.
 This also means you can easily create an `mcinstance` file that will both work for servers and clients.
 
 Doing so is pretty easy, just add the `side` property to your resource. It can either be `client`, `server` or `both` (which is the default value, any incorrect value is also considered as `both`).
