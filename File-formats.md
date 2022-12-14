@@ -29,6 +29,16 @@ Then, just make sure to respect this file structure in your `mcinstance` file:
     |__ config
     |__ options.txt
     |__ ...
+|__ client-overrides
+    |__ mods
+    |__ config
+    |__ optionsof.txt
+    |__ ...
+|__ server-overrides
+    |__ mods
+    |__ config
+    |__ fileAtRoot.txt
+    |__ ...
 ```
 
 As you can see, an `mcinstance` file can basically be split into two parts: the `overrides` folder and the `packconfig` files (see below).
