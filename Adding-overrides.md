@@ -16,3 +16,11 @@ NOTE 1: Previous versions of the mod allowed to clear entire folders. This might
 NOTE 2: It is possible to overwrite existing mod files, even if they're already loaded by Forge. This works as expected, however, keep in mind that if you're replacing a loaded jar with one with different classes, the game will probably crash if the mod tries to access the old ones, i can't do much about it.
 
 Thus, it is recommended for users to delete their mods and resourcepacks before doing any modpack update. Users can still add their own mods by using the `carryover` folder anyways.
+
+## Sided overrides
+
+Since version 2.5, a sided overrides feature was added. Basically, you can now use a `client-overrides` or a `server-overrides` folder to include files only used either on the `client` or the `server` side. The normal `overrides` folder should be used for general files that apply both to the client and the server sides.
+
+Those work exactly like the normal `overrides` folder, just add your files like you would in the `.minecraft` folder. Those folders will get merged right after the general `overrides`.
+
+NOTE: Currently, those files overwrite downloaded files with the same name. I'm not sure this behavior will stay the same.
